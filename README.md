@@ -25,6 +25,6 @@ Jogo de perguntas e respostas sobre Minecraft, desenvolvido em Dart para funcion
 - Visual Studio Code
 
 ## Integrantes
-- Aluno 1: [jhon wesley dos santos araujo]
-- Aluno 2: [Elyas Da Silva Dultra]
-- Turma/Trilha: [Desenvolvimento Mobile]
+- Aluno 1: jhon wesley dos santos araujo
+- Aluno 2: Elyas Da Silva Dultra
+- Turma/Trilha: Desenvolvimento Mobile
